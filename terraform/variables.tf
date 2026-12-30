@@ -5,7 +5,7 @@ variable aws_region {
 
 variable "s3_bucket" {
   type        = string
-  default     = "housing-intelligence-data"
+  default     = "housing-intelligence-data1"
   description = "s3 bucket to store the messages"
 }
 
